@@ -11,12 +11,11 @@ captures/
 # Rust build artifacts
 **/target/
 
-# Local working / decompile / release binaries
+# Local working / decompile / temp binaries
 work/
-release-v*/
-*.apk
+release-v0.12.1/
+release-v0.12.9/
 *.aab
 *.ap_
-*.zip
 *.keystore
 *.jks

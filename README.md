@@ -5,13 +5,13 @@
 
 **从课文里拾起生词，让阅读继续。**
 
-拍照识词 · 课文词库 · 跨应用划词翻译 · 本地学习资料
+拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/mrhwrn0504/shici?label=Release)](https://github.com/mrhwrn0504/shici/releases/latest)
+[![Version](https://img.shields.io/badge/Version-0.12.8-4d6555)](release-v0.12.8/shici-0.12.8-arm64.apk)
 
-[下载 Android 安装包](https://github.com/mrhwrn0504/shici/releases/latest) · [快速开始](QUICKSTART.md) · [功能详解](FEATURES.md) · [常见问题](FAQ.md) · [构建指南](BUILDING.md) · [问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[下载 0.12.8 安装包](release-v0.12.8/shici-0.12.8-arm64.apk) · [Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [快速开始](QUICKSTART.md) · [功能详解](FEATURES.md) · [常见问题](FAQ.md) · [构建指南](BUILDING.md) · [问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
@@ -59,9 +59,8 @@
 
 | 能力 | 首次联网 | 后续离线 |
 | --- | --- | --- |
-| 拍照 OCR、基础词典、词缀助记、记录浏览 | 不需要下载模型，随 APK 提供 | 支持 |
-| 离线词库/短语翻译 | 无需下载语言包，随 APK 内置 | 支持 |
-| 跨应用长按选词悬浮翻译（`PROCESS_TEXT`） | 在线翻译需网络；断网自动回退本地词库 | 词库模式支持 |
+| 拍照 OCR、基础词典、记录浏览 | 不需要下载 OCR 模型，随 APK 提供 | 支持 |
+| 离线中英互译 | 需下载 Google 中文翻译模型，英语模型已内置 | 模型就绪后支持 |
 | 英语离线朗读 | 取决于手机 TTS 是否已有英语语音 | 有离线音色时支持 |
 | 在线多语种互译、联网词典补全、在线发音 | 需要网络，受服务可达性和额度限制 | 不支持 |
 | 检查软件更新 | 需访问 GitHub 发布源 | 不支持 |
@@ -80,7 +79,7 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 
 ## 开源与致谢
 
-原项目：[zkwi/vocab-capture-android](https://github.com/zkwi/vocab-capture-android)，[MIT License](LICENSE)。识别使用 PaddleOCR Android SDK / ONNX Runtime / OpenCV；离线翻译使用 Google ML Kit；词典包含 ECDICT、NYIST-OS/WordList 等资料，对应来源与许可保留在源码和应用资源中。在线服务说明见 [PRIVACY.md](PRIVACY.md)。新图标由图像生成工具辅助设计，应用内保留 TRP 标识。
+原项目：[zkwi/vocab-capture-android](https://github.com/zkwi/vocab-capture-android)，[MIT License](LICENSE)。0.12.8 识别与离线翻译使用 Google ML Kit；词典包含 ECDICT、NYIST-OS/WordList 等资料，对应来源与许可保留在源码和应用资源中。在线服务说明见 [PRIVACY.md](PRIVACY.md)。新图标由图像生成工具辅助设计，应用内保留 TRP 标识。
 
 文档结构参考 [GitHub README 指南](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)、[ReadYou](https://github.com/ReadYouApp/ReadYou) 与 [AnkiDroid](https://github.com/ankidroid/Anki-Android) 的入口组织方式；未复制其界面或宣传素材。
 
@@ -89,3 +88,5 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 0.12.0：支持主页面左右滑动；学习页精简为阅读、听读、书写；选段译文用弹窗显示。安装统计在设置的数据分组内，0.12.1起默认参与，可关闭；仅统计参与的安装，不等于精确人数。
 
 0.12.2恢复版：以0.11.1完整功能界面为基准，找回常驻的选词/选段翻译入口；仅简化翻译更多。底部三导航合为悬浮椭圆胶囊，顶部改为紧凑图标栏。使用递增版本号，可覆盖安装保留资料。
+
+0.12.8：采用轻量级 Google ML Kit OCR（安装包精简至 14.27 MB），保留原文下方「查选中词」「翻译选段」快捷按钮并移除安装统计缓存；对应安装包与提取源码归档见 [release-v0.12.8](release-v0.12.8)。
