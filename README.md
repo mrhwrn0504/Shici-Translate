@@ -5,9 +5,13 @@
 
 **从课文里拾起生词，让阅读继续。**
 
-拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
+拍照识词 · 课文词库 · 跨应用划词翻译 · 本地学习资料
 
-[下载 Android 安装包](https://github.com/mrhwrn0504/shici/releases/latest) · [快速开始](QUICKSTART.md) · [功能详解](FEATURES.md) · [常见问题](FAQ.md) · [问题反馈](https://github.com/mrhwrn0504/shici/issues/new)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/mrhwrn0504/shici?label=Release)](https://github.com/mrhwrn0504/shici/releases/latest)
+
+[下载 Android 安装包](https://github.com/mrhwrn0504/shici/releases/latest) · [快速开始](QUICKSTART.md) · [功能详解](FEATURES.md) · [常见问题](FAQ.md) · [构建指南](BUILDING.md) · [问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
@@ -55,8 +59,9 @@
 
 | 能力 | 首次联网 | 后续离线 |
 | --- | --- | --- |
-| 拍照 OCR、基础词典、记录浏览 | 不需要下载 OCR 模型，随 APK 提供 | 支持 |
-| 离线中英互译 | 需下载 Google 中文翻译模型，英语模型已内置 | 模型就绪后支持 |
+| 拍照 OCR、基础词典、词缀助记、记录浏览 | 不需要下载模型，随 APK 提供 | 支持 |
+| 离线词库/短语翻译 | 无需下载语言包，随 APK 内置 | 支持 |
+| 跨应用长按选词悬浮翻译（`PROCESS_TEXT`） | 在线翻译需网络；断网自动回退本地词库 | 词库模式支持 |
 | 英语离线朗读 | 取决于手机 TTS 是否已有英语语音 | 有离线音色时支持 |
 | 在线多语种互译、联网词典补全、在线发音 | 需要网络，受服务可达性和额度限制 | 不支持 |
 | 检查软件更新 | 需访问 GitHub 发布源 | 不支持 |

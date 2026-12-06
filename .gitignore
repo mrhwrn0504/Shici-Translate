@@ -1,0 +1,22 @@
+# Build & IDE artifacts
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.cxx/
+captures/
+
+# Rust build artifacts
+**/target/
+
+# Local working / decompile / release binaries
+work/
+release-v*/
+*.apk
+*.aab
+*.ap_
+*.zip
+*.keystore
+*.jks
