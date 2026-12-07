@@ -8,19 +8,19 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.91/shici-0.14.91-arm64.apk)
-[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.14.91/shici-0.14.91-source.zip)
-[![Version](https://img.shields.io/badge/Version-0.14.91-c9a259)](release-v0.14.91/shici-0.14.91-arm64.apk)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.92/shici-0.14.92-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.14.92/shici-0.14.92-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.14.92-c9a259)](release-v0.14.92/shici-0.14.92-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[📥 下载 0.14.91 安装包（仅 8.11 MB）](release-v0.14.91/shici-0.14.91-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.14.92 安装包（仅 8.11 MB）](release-v0.14.92/shici-0.14.92-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-> **0.14.91 · 拍照闪退修复 + 磨砂选段卡片 + 朗读原文外置版**：
-> - **彻底修复拍照扫图闪退**：补齐 ML Kit / Firebase 组件发现 ProGuard 混淆保护规则、`ocrEngine` 懒重建与全量 `Throwable` 兜底，实测完整保留离线 OCR 组件（APK `8.11 MB`）。
-> - **重绘「选段译文」底部磨砂卡片**：告别生硬原生灰框，统一为与词条详情同款的底部滑出毛玻璃卡片（含朗读、复制、原文对照）。
-> - **外置「朗读原文」按钮**：将「朗读原文」从「更多」移至输入框下方常用操作栏，与「查选中词」「翻译选段」并排一键触发。
+> **0.14.92 · 课文原序排列 + 翻译页精简版**：
+> - **词汇与搜索严格按课文出现顺序排列**：扫描出的重点词与关键词搜索结果均与书页阅读顺序保持一致，对照课文查词更顺手。
+> - **翻译页进一步去冗余**：去掉「更多」里的重复「朗读原文」按钮，并将模式切换更名为更自然的 **「在线翻译 / 离线翻译」**。
+> - 延续 `0.14.91` 的 8.11 MB 轻量包、毫秒级离线 ML Kit 书页 OCR、国内双引擎竞速翻译与底部磨砂选段卡片。
 
 ---
 
@@ -130,3 +130,5 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 0.14.90：英文书页 OCR 换芯 100% 离线内置 Google ML Kit Latin（整页毫秒级识别且精准不漏词，APK 瘦身至 `7.95 MB`）；在线翻译改为国内有道直连与 `clients5` 双引擎并发竞速；离线模式新增中文正向最大匹配分词整句翻译与清爽英译中；强化翻译页全部按钮边框辨识度。对应安装包与源码归档见 [release-v0.14.90](release-v0.14.90)。
 
 0.14.91：修复 R8 裁剪 ML Kit 组件导致的拍照扫图闪退；将「选段译文」重绘为与词卡同款的底部磨砂滑出卡片；把「朗读原文」外置到翻译输入卡片底部工具栏。对应安装包与源码归档见 [release-v0.14.91](release-v0.14.91)。
+
+0.14.92：扫描词汇列表与搜索结果默认严格按课文出现顺序排列；移除「更多」菜单中重复的「朗读原文」按钮；将模式切换更名为「在线翻译 / 离线翻译」。对应安装包与源码归档见 [release-v0.14.92](release-v0.14.92)。

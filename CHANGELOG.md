@@ -1,5 +1,11 @@
 # 版本记录
 
+## 0.14.92 · 课文原序排列与翻译页去冗余
+
+- **按课文出现顺序排列（含搜索）**：`LearningWordSelector` 与 `MainActivity` 词汇/搜索列表默认保持课文从上到下的原始出现顺序（`versionCode = 216`）。
+- **翻译页去冗余**：移除「更多」菜单里重复的「朗读原文」按钮，并将「在线神经 / 离线词库」更名为更自然的「在线翻译 / 离线翻译」。
+- 对应安装包（`8.11 MB`）与精简源码归档见 [release-v0.14.92](release-v0.14.92)。
+
 ## 0.14.91 · 拍照闪退修复、磨砂选段卡片与朗读原文外置
 
 - **彻底修复拍照扫图闪退**：在 `proguard-rules.pro` 补充 `com.google.mlkit.**`、`com.google.firebase.components.**` 与 `com.google.android.libraries.vision.**` 混淆保护；`PaddleOcrEngine` 捕获全量 `Throwable`；`MainActivity.recognizeImage()` 增加 `ocrEngine` 空保护（`versionCode = 215`）。
