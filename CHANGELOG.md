@@ -1,5 +1,14 @@
 # 版本记录
 
+## 0.14.89 · 全页 OCR 补漏、中英离线反查、毛玻璃配色统一与左滑/划词修复
+
+- **全页 OCR 检出修复**：`PaddleOcrEngine` 将检测边长调整为 `1600px`、检测阈值 `detBoxThresh` 降至 `0.36f`，解决拍摄书页上半部分略柔焦段落漏检问题（`versionCode = 213`）。
+- **离线中译英修复 & 默认在线神经**：修复 `MlKitTranslationBackend` 中文译英文原样返回的问题，新增高频中英词表与 4.5 万词库反向查词及语种自动识别；翻译页默认切换为高速「在线神经」模式。
+- **翻译页配色统一 & 飘雪柔化**：去掉翻译页高饱和浅蓝大色块，将模式胶囊、「翻译」主按钮与「朗读译文 / 复制」全面统一为低饱和磨砂毛玻璃 + 细光边风格；适当降低飘雪前景亮度避免遮字。
+- **Android 14+ 左滑返回修复**：在清单配置 `enableOnBackInvokedCallback="false"` 并于 `MainActivity` 注册 `OnBackInvokedDispatcher`，彻底修复预测性返回绕过拦截导致收输入法时误退应用的问题。
+- **恢复系统长按划词翻译**：移除 `ProcessTextActivity` 的 `singleInstance` 冲突，改用 `taskAffinity=""` + `FLAG_ACTIVITY_MULTIPLE_TASK`，既不拉起后台主界面又完整恢复系统 `ACTION_PROCESS_TEXT` 选词菜单。
+- 对应安装包与精简源码归档（`16.21 MB`）见 [release-v0.14.89](release-v0.14.89)。
+
 ## 0.14.88 · 标准美音朗读、毛玻璃语言面板、防误退与枝晶飘雪
 
 - **标准美音流式朗读**：`ProcessTextActivity` 与 `MainActivity.speak()` 优先通过 `MediaPlayer` 播放有道标准美音（`dictvoice?type=2`），彻底解决国产手机未装英文 TTS 时逐字母拼读的问题，无网自动回退本地 TTS（`versionCode = 212`）。

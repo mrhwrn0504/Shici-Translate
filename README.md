@@ -8,20 +8,20 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.88/shici-0.14.88-arm64.apk)
-[![OCR](https://img.shields.io/badge/OCR-PaddleOCR%20%2B%20Rust-5b7a68)](release-v0.14.88/shici-0.14.88-source.zip)
-[![Version](https://img.shields.io/badge/Version-0.14.88-c9a259)](release-v0.14.88/shici-0.14.88-arm64.apk)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.89/shici-0.14.89-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-PaddleOCR%20%2B%20Rust-5b7a68)](release-v0.14.89/shici-0.14.89-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.14.89-c9a259)](release-v0.14.89/shici-0.14.89-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[📥 下载 0.14.88 安装包](release-v0.14.88/shici-0.14.88-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.14.89 安装包](release-v0.14.89/shici-0.14.89-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-> **0.14.88 · 体验精修与真人美音版**：
-> - **标准美音流式朗读**：主页与快捷弹窗均优先播放有道标准美音（无网再回退本地 TTS），彻底告别国产手机 TTS 一个字母一个字母蹦的问题。
-> - **有道在线 + 原形双路音标补全**：复数/复合词（如 `breadlines`）自动补全规范 IPA 音标；外层四列词卡恢复极简清爽，点击单词进入详情或弹窗时清晰展示音标。
-> - **毛玻璃双列语言选择底部弹窗**：告别原生毛坯语言列表，支持 12 语种原生字幕与平滑滑入动效。
-> - **智能返回拦截 & 电影感枝晶飘雪**：左滑优先收起输入法、次级页回首页、首页再滑防误退；移除手动分级，雪花升级为六瓣枝晶 + 柔光散景 + 自然阵风。
+> **0.14.89 · 全页 OCR 补漏、中英双语修复与毛玻璃统一版**：
+> - **整页书本 OCR 检出修复**：检测边长回调至 `1600px` 并将检测框阈值降至 `0.36f`，彻底修复书页上半部分略柔焦文本漏检问题。
+> - **翻译页默认「在线神经」+ 真正的离线中译英**：补全 `MlKitTranslationBackend` 离线中文反查英文（如“你好 → hello”及 4.5 万词反查）并自动识别中英方向；翻译页全面统一为低饱和深色毛玻璃光框配色。
+> - **真正拦截 Android 14/15/16 预测性左滑返回**：同时注册 `OnBackInvokedDispatcher` 与 `enableOnBackInvokedCallback="false"`，左滑优先收起输入法、次级页回首页、首页防误退。
+> - **恢复系统长按划词翻译（`PROCESS_TEXT`）**：移除冲突的 `singleInstance` 改用 `taskAffinity=""` + `FLAG_ACTIVITY_MULTIPLE_TASK`，既不拉起后台主应用又完整恢复系统划词菜单。
 
 ---
 
@@ -125,3 +125,5 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 0.14.87：新增 2027 元旦多层飘雪彩蛋（`WinterSnowView`，点顶栏 `❄ 2027` 开关）；重绘专属悬浮图标 `ic_float_shici` 并升级为「一点即译、再点收起」；全面补全 4.5 万词规范 IPA 音标（含词卡、详情页、快捷弹窗及在线音标兜底）；精修翻译页一体化毛玻璃输入/输出卡片。对应安装包与源码归档见 [release-v0.14.87](release-v0.14.87)。
 
 0.14.88：主页与弹窗接入有道标准美音流式朗读（彻底解决中文 TTS 逐字母拼读）及有道+原形在线 IPA 音标补全；移除手动英语分级并恢复清爽词卡（点词显音标）；重绘毛玻璃双列语言选择底部弹窗；新增左滑收起输入法与防误退拦截；升级六瓣枝晶电影感飘雪动效。对应安装包与源码归档见 [release-v0.14.88](release-v0.14.88)。
+
+0.14.89：修复书页上半部 OCR 漏检（`1600px` + `0.36f`）；默认切换在线神经翻译并补全离线中译英词库反查；统一翻译页深色毛玻璃配色并柔化飘雪透明度；通过 `OnBackInvokedDispatcher` 真正修复 Android 14+ 左滑误退；移除 `singleInstance` 冲突完整恢复系统长按划词翻译（`PROCESS_TEXT`）。对应安装包与源码归档见 [release-v0.14.89](release-v0.14.89)。
