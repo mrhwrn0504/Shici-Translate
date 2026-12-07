@@ -1,5 +1,12 @@
 # 版本记录
 
+## 0.14.81 · 快捷查词与离线翻译增强
+
+- 保留 `0.14.80` 界面与布局（`versionCode = 205`），修复查看原图（`showAnnotatedImage`）未显示图片的问题，并将词缀展示替换为 `WordMorphemeAnalyzer`。
+- 内置免下载离线英汉翻译（移除 `com.google.mlkit:translate:17.0.3` 外部模型下载依赖），并优化 `PaddleOcrEngine` 与 `LearningWordSelector` 识别选词。
+- 新增多入口无危险权限快捷查词/翻译：系统长按划词菜单（`PROCESS_TEXT`）、系统分享（`ACTION_SEND`）、下拉控制中心快捷开关「拾词翻译」（`TranslateTileService`）、桌面长按快捷方式，以及回切应用自动识别新复制英文单词/句子的弹窗。
+- 对应安装包与完整源码归档见 [release-v0.14.81](release-v0.14.81)。
+
 ## 0.12.8 · 开源归档版
 
 - 采用轻量级 ML Kit OCR，APK 体积精简至 **14.27 MB**。
