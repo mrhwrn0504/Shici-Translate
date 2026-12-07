@@ -8,16 +8,16 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.83/shici-0.14.83-arm64.apk)
-[![OCR](https://img.shields.io/badge/OCR-PaddleOCR%20%2B%20Rust-5b7a68)](release-v0.14.83/shici-0.14.83-source.zip)
-[![Version](https://img.shields.io/badge/Version-0.14.84-2d6a4f)](release-v0.14.84/shici-0.14.84-arm64.apk)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.85/shici-0.14.85-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-PaddleOCR%20%2B%20Rust-5b7a68)](release-v0.14.85/shici-0.14.85-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.14.85-2d6a4f)](release-v0.14.85/shici-0.14.85-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[📥 下载 0.14.84 安装包](release-v0.14.84/shici-0.14.84-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.14.85 安装包](release-v0.14.85/shici-0.14.85-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-> **0.14.84 重点更新**：新增仿扫图底部滑出词卡（同款配色、精简核心义、词缀助记与展开更多）、**可选桌面悬浮翻译球**（翻译页右上角与设置页均可一键开关）、**控制中心单色快捷磁贴**（支持 Android 13+ 一键添加且独立任务栈不跳转回主应用）以及原图缩放与框选局部 OCR 修复。
+> **0.14.85 重点更新**：OCR 检测边长优化至 `1280px` 提速并过滤断词/用户名噪点，在线长句多线程并发提速，**可展开/收起的新款动效悬浮球** + **可选无障碍免复制取词**，紧凑胶囊翻译页 + **元旦星芒微粒动效**！
 
 ---
 
@@ -113,3 +113,5 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 0.14.83：按扫图词卡样式重构底部弹出翻译卡片（底部滑入动效、同步主题配色、精简核心义与可展开完整释义），新增可选桌面悬浮翻译球（翻译页右上角与设置页均可开关），并在设置页新增 Android 13+ 一键添加控制中心磁贴入口。对应安装包与源码归档见 [release-v0.14.83](release-v0.14.83)。
 
 0.14.84：将 `ProcessTextActivity` 设为独立任务栈（`taskAffinity=""` + `singleInstance`），后台存在拾词进程时从控制中心或悬浮球呼出翻译卡片不再把主应用拉到前台。对应安装包与源码归档见 [release-v0.14.84](release-v0.14.84)。
+
+0.14.85：优化 PaddleOCR 识别速度（`1280px`）与首字母漏切/错词过滤；在线长句改为多线程并发；悬浮球升级为呼吸脉冲 + 点击展开英文词条再点击翻译收起；新增可选无障碍免复制取词（`SelectionAccessibilityService`）、紧凑胶囊翻译页与元旦星芒动效（`NewYearSparkleView`）。对应安装包与源码归档见 [release-v0.14.85](release-v0.14.85)。

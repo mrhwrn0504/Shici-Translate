@@ -1,5 +1,13 @@
 # 版本记录
 
+## 0.14.85 · OCR 提速纠错、并发长句翻译、动效悬浮球与元旦动效
+
+- **OCR 提速与纠错**：`PaddleOcrEngine` 将检测边长从 `2048` 优化为 `1280` 并适度放大 `detUnclipRatio`（`1.75f`）防止首字母被切掉；`LearningWordSelector` 过滤非核心 2 字母缩写、降低未收录词/用户名噪点权重并补充单字母前缀漏切恢复（`versionCode = 209`）。
+- **长句翻译加速**：`OnlineTranslationBackend` 改为最多 4 路并发切片请求并缩短超时；`MlKitTranslationBackend` 消除短语循环内重复全串小写转换。
+- **新款动效悬浮球 & 可选免复制取词**：`FloatingTranslateService` 新增呼吸脉冲、点击弹性展开词条（再点翻译并自动收起）及贴边弹性吸附；新增可选 `SelectionAccessibilityService`（设置页开关），在 X 等软件长按选中英文无需点复制即可取词。
+- **翻译页重绘 & 元旦动效**：翻译页顶部整合为紧凑胶囊模式切换 + 悬浮球开关；语言互换按钮加入旋转动效；新增轻量 `NewYearSparkleView` 元旦星芒微粒动效。
+- 对应安装包与精简源码归档（`16.2 MB`）见 [release-v0.14.85](release-v0.14.85)。
+
 ## 0.14.84 · 独立弹窗任务栈
 
 - 为 `ProcessTextActivity` 增加 `android:taskAffinity=""` 与 `android:launchMode="singleInstance"`，后台存在拾词进程时点击控制中心磁贴或悬浮球不会跳转回主应用界面（`versionCode = 208`）。
