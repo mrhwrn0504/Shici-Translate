@@ -1,5 +1,10 @@
 # 版本记录
 
+## 0.14.84 · 独立弹窗任务栈
+
+- 为 `ProcessTextActivity` 增加 `android:taskAffinity=""` 与 `android:launchMode="singleInstance"`，后台存在拾词进程时点击控制中心磁贴或悬浮球不会跳转回主应用界面（`versionCode = 208`）。
+- 对应安装包与完整源码归档见 [release-v0.14.84](release-v0.14.84)。
+
 ## 0.14.83 · 仿扫图底部词卡与可选悬浮翻译球
 
 - 重构 `ProcessTextActivity` 为底部弹出卡片，加入平滑滑入/滑出动效，并通过 `ThemePalette` 同步应用当前主题配色（深色/蓝色/绿色/暖色及壁纸取色）。
