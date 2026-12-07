@@ -8,20 +8,20 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.89/shici-0.14.89-arm64.apk)
-[![OCR](https://img.shields.io/badge/OCR-PaddleOCR%20%2B%20Rust-5b7a68)](release-v0.14.89/shici-0.14.89-source.zip)
-[![Version](https://img.shields.io/badge/Version-0.14.89-c9a259)](release-v0.14.89/shici-0.14.89-arm64.apk)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.90/shici-0.14.90-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.14.90/shici-0.14.90-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.14.90-c9a259)](release-v0.14.90/shici-0.14.90-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[📥 下载 0.14.89 安装包](release-v0.14.89/shici-0.14.89-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.14.90 安装包（仅 7.95 MB）](release-v0.14.90/shici-0.14.90-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-> **0.14.89 · 全页 OCR 补漏、中英双语修复与毛玻璃统一版**：
-> - **整页书本 OCR 检出修复**：检测边长回调至 `1600px` 并将检测框阈值降至 `0.36f`，彻底修复书页上半部分略柔焦文本漏检问题。
-> - **翻译页默认「在线神经」+ 真正的离线中译英**：补全 `MlKitTranslationBackend` 离线中文反查英文（如“你好 → hello”及 4.5 万词反查）并自动识别中英方向；翻译页全面统一为低饱和深色毛玻璃光框配色。
-> - **真正拦截 Android 14/15/16 预测性左滑返回**：同时注册 `OnBackInvokedDispatcher` 与 `enableOnBackInvokedCallback="false"`，左滑优先收起输入法、次级页回首页、首页防误退。
-> - **恢复系统长按划词翻译（`PROCESS_TEXT`）**：移除冲突的 `singleInstance` 改用 `taskAffinity=""` + `FLAG_ACTIVITY_MULTIPLE_TASK`，既不拉起后台主应用又完整恢复系统划词菜单。
+> **0.14.90 · 极速离线书页 OCR + 国内秒翻 + 清晰按钮全面升级版**：
+> - **英文书页 OCR 换芯 Google ML Kit（100% 离线内置）**：整页识别速度提升 10 倍以上（毫秒级出词），曲面书页全页精准检出不再漏上半页，安装包同步瘦身至 **`7.95 MB`**！
+> - **国内低延迟双引擎并发神经翻译**：有道国内直连（`m.youdao.com`）与 `clients5` 并行竞速（谁先返回立刻采用），彻底告别国内直连国外接口超时卡顿。
+> - **离线中英整句分词互译**：离线模式新增中文正向最大匹配分词互译（如“如果我们”→`If we`）与清爽可读英译中，不再只能翻单个词。
+> - **翻译页高辨识度按钮**：语言下拉按钮（`中文 ▾ / 英语 ▾`）、`查选中词`、`翻译选段`、`立即翻译` 主按钮与 `更多` 全面加入清晰磨砂边框与对比层次。
 
 ---
 
@@ -127,3 +127,5 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 0.14.88：主页与弹窗接入有道标准美音流式朗读（彻底解决中文 TTS 逐字母拼读）及有道+原形在线 IPA 音标补全；移除手动英语分级并恢复清爽词卡（点词显音标）；重绘毛玻璃双列语言选择底部弹窗；新增左滑收起输入法与防误退拦截；升级六瓣枝晶电影感飘雪动效。对应安装包与源码归档见 [release-v0.14.88](release-v0.14.88)。
 
 0.14.89：修复书页上半部 OCR 漏检（`1600px` + `0.36f`）；默认切换在线神经翻译并补全离线中译英词库反查；统一翻译页深色毛玻璃配色并柔化飘雪透明度；通过 `OnBackInvokedDispatcher` 真正修复 Android 14+ 左滑误退；移除 `singleInstance` 冲突完整恢复系统长按划词翻译（`PROCESS_TEXT`）。对应安装包与源码归档见 [release-v0.14.89](release-v0.14.89)。
+
+0.14.90：英文书页 OCR 换芯 100% 离线内置 Google ML Kit Latin（整页毫秒级识别且精准不漏词，APK 瘦身至 `7.95 MB`）；在线翻译改为国内有道直连与 `clients5` 双引擎并发竞速；离线模式新增中文正向最大匹配分词整句翻译与清爽英译中；强化翻译页全部按钮边框辨识度。对应安装包与源码归档见 [release-v0.14.90](release-v0.14.90)。
