@@ -8,16 +8,31 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.83/shici-0.14.83-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-PaddleOCR%20%2B%20Rust-5b7a68)](release-v0.14.83/shici-0.14.83-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.14.83-2d6a4f)](release-v0.14.83/shici-0.14.83-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-0.14.82-4d6555)](release-v0.14.82/shici-0.14.82-arm64.apk)
 
-[下载 0.14.82 安装包](release-v0.14.82/shici-0.14.82-arm64.apk) · [Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [快速开始](QUICKSTART.md) · [功能详解](FEATURES.md) · [常见问题](FAQ.md) · [构建指南](BUILDING.md) · [问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.14.83 安装包](release-v0.14.83/shici-0.14.83-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-拾词面向“读英语时，查词太频繁、查过又忘、扫描结果不好找”的场景：拍下课文，整理重点词；一屏浏览英文和一个中文意思，点词再看音标、词性与原句。课文、单词和译文保存在一起，之后可以继续阅读。
+> **0.14.83 重点更新**：新增仿扫图底部滑出词卡（同款配色、精简核心义、词缀助记与展开更多）、**可选桌面悬浮翻译球**（翻译页右上角与设置页均可一键开关）、**控制中心单色快捷磁贴**（支持 Android 13+ 应用内一键添加）以及原图缩放与框选局部 OCR 修复。
+
+---
+
+拾词面向“读英语时，查词太频繁、查过又忘、扫描结果不好找”的场景：拍下课文，整理重点词；一屏浏览英文和一个中文意思，点词再看音标、词性与原句。课文、单词和译文保存在一起，之后可以继续阅读；同时支持在 **X（Twitter）等任意应用**里通过控制中心、悬浮球或长按菜单即时查词。
 
 本仓库是**改进版的发布与使用指南仓库**。每个 Release 附有签名 APK、更新信息、校验摘要和对应源码压缩包；原始开源项目是 [zkwi/vocab-capture-android](https://github.com/zkwi/vocab-capture-android)。
+
+## ✨ 跨软件快捷查词方式
+
+| 触发方式 | 所需权限 | 适用场景 |
+| --- | --- | --- |
+| **控制中心「拾词翻译」磁贴** | 无需额外敏感权限 | 在 **X（Twitter）** 等屏蔽系统菜单的应用复制英文后，下拉控制中心一键弹出底部词卡（设置页支持 Android 13+ 一键添加） |
+| **🫧 桌面悬浮翻译球（可选）** | 仅开启时请求悬浮窗权限 | 默认关闭，可在**翻译页右上角**或**设置 → 快捷查词**随时开关；贴边悬停，轻点即从底部滑出词卡 |
+| **系统长按菜单「拾词翻译」** | 无需权限 | 在浏览器、笔记、阅读器等支持 `PROCESS_TEXT` 的应用长按选词直接查词 |
+| **回切应用自动识别** | 无需权限 | 复制英文单词/句子后切回拾词或通过侧边栏小窗打开，自动弹出查词卡片 |
 
 ## 先看界面结构
 
@@ -94,3 +109,5 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 0.14.81：基于 PaddleOCR 与 Rust 核心引擎，内置免下载离线英汉翻译，修复原图详情高度显示问题并升级 `WordMorphemeAnalyzer` 词缀助记；新增系统长按 `PROCESS_TEXT` 弹窗、分享翻译、下拉控制中心快捷开关（`TranslateTileService`）、桌面长按快捷方式，以及回切应用自动识别英文剪贴板弹窗。对应安装包与源码归档见 [release-v0.14.81](release-v0.14.81)。
 
 0.14.82：修复原图缩放 `OcrOverlay.baseScale()` 整数除法导致原图缩成 1 像素小点的 Bug（同步恢复框选裁剪识别），优化控制中心「拾词翻译」为 24dp 单色矢量图标（`ic_qs_translate.xml`），并在快捷弹窗与原图交互提示中加入克制的 Emoji 点缀。对应安装包与源码归档见 [release-v0.14.82](release-v0.14.82)。
+
+0.14.83：按扫图词卡样式重构底部弹出翻译卡片（底部滑入动效、同步主题配色、精简核心义与可展开完整释义），新增可选桌面悬浮翻译球（翻译页右上角与设置页均可开关），并在设置页新增 Android 13+ 一键添加控制中心磁贴入口。对应安装包与源码归档见 [release-v0.14.83](release-v0.14.83)。

@@ -1,5 +1,13 @@
 # 版本记录
 
+## 0.14.83 · 仿扫图底部词卡与可选悬浮翻译球
+
+- 重构 `ProcessTextActivity` 为底部弹出卡片，加入平滑滑入/滑出动效，并通过 `ThemePalette` 同步应用当前主题配色（深色/蓝色/绿色/暖色及壁纸取色）。
+- 词卡默认仅展示精简「核心义」与 `WordMorphemeAnalyzer` 词缀助记，完整词典释义与常用表达收进「更多」折叠区，保留发音、复制、收藏与跳转主应用。
+- 新增可选桌面悬浮翻译球 `FloatingTranslateService`（默认关闭，不强制索权），可在**翻译页右上角**或**设置 → 快捷查词与悬浮窗**随时开关。
+- 在设置页新增「添加『拾词翻译』到控制中心」入口（Android 13+ 调用系统 `StatusBarManager.requestAddTileService` 一键弹窗添加）。
+- 对应安装包与完整源码归档见 [release-v0.14.83](release-v0.14.83)。
+
 ## 0.14.82 · 原图显示修复与控制中心图标优化
 
 - 修复 `OcrOverlay.baseScale()` 中 `int / int` 整数除法导致高分辨率原图缩成 1 像素小点的 Bug，恢复正常缩放、拖动与框选局部裁剪 OCR 识别。
