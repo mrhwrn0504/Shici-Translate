@@ -1,5 +1,12 @@
 # 版本记录
 
+## 0.14.91 · 拍照闪退修复、磨砂选段卡片与朗读原文外置
+
+- **彻底修复拍照扫图闪退**：在 `proguard-rules.pro` 补充 `com.google.mlkit.**`、`com.google.firebase.components.**` 与 `com.google.android.libraries.vision.**` 混淆保护；`PaddleOcrEngine` 捕获全量 `Throwable`；`MainActivity.recognizeImage()` 增加 `ocrEngine` 空保护（`versionCode = 215`）。
+- **重绘「选段译文」弹窗**：将原 `AlertDialog` 升级为底部滑出毛玻璃卡片，与单词详情卡片风格完全统一。
+- **外置「朗读原文」按钮**：移出「更多」菜单，与「查选中词」「翻译选段」并排置于输入卡片底部工具栏。
+- 对应安装包（`8.11 MB`）与精简源码归档（`4.95 MB`）见 [release-v0.14.91](release-v0.14.91)。
+
 ## 0.14.90 · 毫秒级离线 ML Kit 书页 OCR、国内双引擎秒翻与高辨识度按钮
 
 - **英文书页 OCR 换芯 ML Kit（100% 离线内置）**：将慢速 CPU PaddleOCR 替换为 `com.google.mlkit:text-recognition:16.0.1`，整页书本识别速度提升 10 倍以上且精准覆盖整页（彻底解决只扫出 38 词及 `bee/roy/rut` 错词），安装包瘦身至 **`7.95 MB`**（`versionCode = 214`）。
