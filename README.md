@@ -8,20 +8,20 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.87/shici-0.14.87-arm64.apk)
-[![OCR](https://img.shields.io/badge/OCR-PaddleOCR%20%2B%20Rust-5b7a68)](release-v0.14.87/shici-0.14.87-source.zip)
-[![Version](https://img.shields.io/badge/Version-0.14.87-c9a259)](release-v0.14.87/shici-0.14.87-arm64.apk)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.88/shici-0.14.88-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-PaddleOCR%20%2B%20Rust-5b7a68)](release-v0.14.88/shici-0.14.88-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.14.88-c9a259)](release-v0.14.88/shici-0.14.88-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[📥 下载 0.14.87 安装包](release-v0.14.87/shici-0.14.87-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.14.88 安装包](release-v0.14.88/shici-0.14.88-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-> **0.14.87 · 2027 元旦飘雪精修版**：
-> - **❄ 2027 元旦飘雪彩蛋**：新增多层六瓣晶体雪花与风摆飘雪动效（`WinterSnowView`），点击顶栏 `❄ 2027` 徽标或在设置页可随时开关。
-> - **悬浮窗重绘与「一点即译、再点收起」**：全新定制磨砂方圆拾词专属图标（`ic_float_shici`），点一下直接翻译弹出底部词卡（变为 `×`），再点一下丝滑收起。
-> - **全量 4.5 万词 IPA 音标补全**：词卡、详情页与快捷弹窗全面显示规范 `/.../` 音标，并支持在线词典音标兜底。
-> - **全面毛玻璃 UI 精修**：翻译页整合为一体化毛玻璃输入卡片与译文卡片，延续 4 档英语基础分级与极速神经翻译。
+> **0.14.88 · 体验精修与真人美音版**：
+> - **标准美音流式朗读**：主页与快捷弹窗均优先播放有道标准美音（无网再回退本地 TTS），彻底告别国产手机 TTS 一个字母一个字母蹦的问题。
+> - **有道在线 + 原形双路音标补全**：复数/复合词（如 `breadlines`）自动补全规范 IPA 音标；外层四列词卡恢复极简清爽，点击单词进入详情或弹窗时清晰展示音标。
+> - **毛玻璃双列语言选择底部弹窗**：告别原生毛坯语言列表，支持 12 语种原生字幕与平滑滑入动效。
+> - **智能返回拦截 & 电影感枝晶飘雪**：左滑优先收起输入法、次级页回首页、首页再滑防误退；移除手动分级，雪花升级为六瓣枝晶 + 柔光散景 + 自然阵风。
 
 ---
 
@@ -123,3 +123,5 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 0.14.86：新增 4 档英语基础分级（初中/高中/四六级/考研原著）并修复逻辑停用词霸榜；升级 Google 神经翻译优先 + 并发兜底加速长句翻译；升级无障碍主动取词（支持自动触发 X/浏览器选区复制）与磁吸半隐磨砂悬浮贴条；新增「元旦鎏金」主题、四角几何星芒动效与统一毛玻璃翻译页。对应安装包与源码归档见 [release-v0.14.86](release-v0.14.86)。
 
 0.14.87：新增 2027 元旦多层飘雪彩蛋（`WinterSnowView`，点顶栏 `❄ 2027` 开关）；重绘专属悬浮图标 `ic_float_shici` 并升级为「一点即译、再点收起」；全面补全 4.5 万词规范 IPA 音标（含词卡、详情页、快捷弹窗及在线音标兜底）；精修翻译页一体化毛玻璃输入/输出卡片。对应安装包与源码归档见 [release-v0.14.87](release-v0.14.87)。
+
+0.14.88：主页与弹窗接入有道标准美音流式朗读（彻底解决中文 TTS 逐字母拼读）及有道+原形在线 IPA 音标补全；移除手动英语分级并恢复清爽词卡（点词显音标）；重绘毛玻璃双列语言选择底部弹窗；新增左滑收起输入法与防误退拦截；升级六瓣枝晶电影感飘雪动效。对应安装包与源码归档见 [release-v0.14.88](release-v0.14.88)。
