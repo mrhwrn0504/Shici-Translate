@@ -9,9 +9,9 @@
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-0.14.81-4d6555)](release-v0.14.81/shici-0.14.81-arm64.apk)
+[![Version](https://img.shields.io/badge/Version-0.14.82-4d6555)](release-v0.14.82/shici-0.14.82-arm64.apk)
 
-[下载 0.14.81 安装包](release-v0.14.81/shici-0.14.81-arm64.apk) · [Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [快速开始](QUICKSTART.md) · [功能详解](FEATURES.md) · [常见问题](FAQ.md) · [构建指南](BUILDING.md) · [问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[下载 0.14.82 安装包](release-v0.14.82/shici-0.14.82-arm64.apk) · [Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [快速开始](QUICKSTART.md) · [功能详解](FEATURES.md) · [常见问题](FAQ.md) · [构建指南](BUILDING.md) · [问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
@@ -92,3 +92,5 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 0.12.8：采用轻量级 Google ML Kit OCR（安装包精简至 14.27 MB），保留原文下方「查选中词」「翻译选段」快捷按钮并移除安装统计缓存；对应安装包与提取源码归档见 [release-v0.12.8](release-v0.12.8)。
 
 0.14.81：基于 PaddleOCR 与 Rust 核心引擎，内置免下载离线英汉翻译，修复原图详情高度显示问题并升级 `WordMorphemeAnalyzer` 词缀助记；新增系统长按 `PROCESS_TEXT` 弹窗、分享翻译、下拉控制中心快捷开关（`TranslateTileService`）、桌面长按快捷方式，以及回切应用自动识别英文剪贴板弹窗。对应安装包与源码归档见 [release-v0.14.81](release-v0.14.81)。
+
+0.14.82：修复原图缩放 `OcrOverlay.baseScale()` 整数除法导致原图缩成 1 像素小点的 Bug（同步恢复框选裁剪识别），优化控制中心「拾词翻译」为 24dp 单色矢量图标（`ic_qs_translate.xml`），并在快捷弹窗与原图交互提示中加入克制的 Emoji 点缀。对应安装包与源码归档见 [release-v0.14.82](release-v0.14.82)。

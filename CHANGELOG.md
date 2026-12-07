@@ -1,5 +1,12 @@
 # 版本记录
 
+## 0.14.82 · 原图显示修复与控制中心图标优化
+
+- 修复 `OcrOverlay.baseScale()` 中 `int / int` 整数除法导致高分辨率原图缩成 1 像素小点的 Bug，恢复正常缩放、拖动与框选局部裁剪 OCR 识别。
+- 优化控制中心快捷磁贴图标，新增 24dp 单色矢量图标 `ic_qs_translate.xml`。
+- 在即时翻译弹窗与原图操作提示中加入克制的 Emoji 点缀（`versionCode = 206`）。
+- 对应安装包与完整源码归档见 [release-v0.14.82](release-v0.14.82)。
+
 ## 0.14.81 · 快捷查词与离线翻译增强
 
 - 保留 `0.14.80` 界面与布局（`versionCode = 205`），修复查看原图（`showAnnotatedImage`）未显示图片的问题，并将词缀展示替换为 `WordMorphemeAnalyzer`。
