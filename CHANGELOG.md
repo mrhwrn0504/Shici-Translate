@@ -1,5 +1,13 @@
 # 版本记录
 
+## 0.14.86 · 英语分级、极速神经翻译、免复制磁吸贴条与 2027 元旦鎏金版
+
+- **英语基础 4 档分级筛选**：在扫描词卡工具栏与设置页新增「初中基础 / 高中高考 / 大学四六级 / 考研原著」切换；修正 `LearningWordSelector` 中 `won't / not / if / no / know / easy` 等基础逻辑词霸榜问题，按词频稀有度把真正的高阶难词排到最前（`versionCode = 210`）。
+- **长句极速神经翻译**：重构 `OnlineTranslationBackend`，优先使用 Google `gtx` 神经翻译接口（单次 POST 可处理 2400 字符整段，毫秒级出译文），不可达时自动降级到 MyMemory 4 路并发翻译。
+- **真·免复制取词 & 磁吸半隐磨砂悬浮贴条**：`SelectionAccessibilityService` 升级为主动遍历窗口选区，并对 X/Chrome 等隐藏选区节点的软件自动触发选区工具栏「复制」按钮；`FloatingTranslateService` 重设计为毛玻璃磁吸半隐贴条，静置自动半隐贴边，轻点弹性展开词条，再点即译并优雅收起。
+- **2027 元旦鎏金主题 & 高级感 UI 重绘**：移除违和的彩色系统 Emoji，新增「元旦鎏金」黑金主题（`ThemePalette`）、顶栏「2027 元旦」限定徽标、四角几何星芒动效（`NewYearSparkleView`）以及统一毛玻璃质感的翻译页与底部词卡。
+- 对应安装包与精简源码归档（`16.2 MB`）见 [release-v0.14.86](release-v0.14.86)。
+
 ## 0.14.85 · OCR 提速纠错、并发长句翻译、动效悬浮球与元旦动效
 
 - **OCR 提速与纠错**：`PaddleOcrEngine` 将检测边长从 `2048` 优化为 `1280` 并适度放大 `detUnclipRatio`（`1.75f`）防止首字母被切掉；`LearningWordSelector` 过滤非核心 2 字母缩写、降低未收录词/用户名噪点权重并补充单字母前缀漏切恢复（`versionCode = 209`）。

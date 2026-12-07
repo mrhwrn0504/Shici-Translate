@@ -8,16 +8,20 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.85/shici-0.14.85-arm64.apk)
-[![OCR](https://img.shields.io/badge/OCR-PaddleOCR%20%2B%20Rust-5b7a68)](release-v0.14.85/shici-0.14.85-source.zip)
-[![Version](https://img.shields.io/badge/Version-0.14.85-2d6a4f)](release-v0.14.85/shici-0.14.85-arm64.apk)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.86/shici-0.14.86-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-PaddleOCR%20%2B%20Rust-5b7a68)](release-v0.14.86/shici-0.14.86-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.14.86-c9a259)](release-v0.14.86/shici-0.14.86-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[📥 下载 0.14.85 安装包](release-v0.14.85/shici-0.14.85-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.14.86 安装包](release-v0.14.86/shici-0.14.86-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-> **0.14.85 重点更新**：OCR 检测边长优化至 `1280px` 提速并过滤断词/用户名噪点，在线长句多线程并发提速，**可展开/收起的新款动效悬浮球** + **可选无障碍免复制取词**，紧凑胶囊翻译页 + **元旦星芒微粒动效**！
+> **0.14.86 · 2027 元旦版重大更新**：
+> - **英语基础 4 档分级筛选**（初中基础 / 高中高考 / 大学四六级 / 考研原著），彻底剔除 `won't / not / if / no / know / easy` 霸榜，把高阶难词排到最前！
+> - **极速神经整段翻译**：优先 Google 神经翻译单次直出整段（毫秒级响应）+ MyMemory 4 路并发兜底。
+> - **真·免复制长按取词 + 磁吸半隐磨砂悬浮贴条**：开启可选无障碍后，长按选中即取词或自动触发选区复制，轻点侧边贴条即刻翻译。
+> - **2027 元旦鎏金主题与星芒动效**：重绘毛玻璃翻译页与底部词卡，移除违和彩色系统 Emoji，新增「元旦鎏金」主题与四角几何星芒动效。
 
 ---
 
@@ -115,3 +119,5 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 0.14.84：将 `ProcessTextActivity` 设为独立任务栈（`taskAffinity=""` + `singleInstance`），后台存在拾词进程时从控制中心或悬浮球呼出翻译卡片不再把主应用拉到前台。对应安装包与源码归档见 [release-v0.14.84](release-v0.14.84)。
 
 0.14.85：优化 PaddleOCR 识别速度（`1280px`）与首字母漏切/错词过滤；在线长句改为多线程并发；悬浮球升级为呼吸脉冲 + 点击展开英文词条再点击翻译收起；新增可选无障碍免复制取词（`SelectionAccessibilityService`）、紧凑胶囊翻译页与元旦星芒动效（`NewYearSparkleView`）。对应安装包与源码归档见 [release-v0.14.85](release-v0.14.85)。
+
+0.14.86：新增 4 档英语基础分级（初中/高中/四六级/考研原著）并修复逻辑停用词霸榜；升级 Google 神经翻译优先 + 并发兜底加速长句翻译；升级无障碍主动取词（支持自动触发 X/浏览器选区复制）与磁吸半隐磨砂悬浮贴条；新增「元旦鎏金」主题、四角几何星芒动效与统一毛玻璃翻译页。对应安装包与源码归档见 [release-v0.14.86](release-v0.14.86)。
