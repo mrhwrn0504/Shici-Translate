@@ -1,5 +1,13 @@
 # 版本记录
 
+## 0.15.4 · 默认离线翻译、固定可滑翻译框、词库滑动修复与配色重绘
+
+- **修复词库页左右滑动失效与悬浮窗贴边裁切**：`PageSwipeFrame` 放宽边缘响应与水平判定并移除词库页非编辑区 `TextView` 拦截，修复左滑到词库后无法左右滑的问题；`FloatingTranslateService` 改为通过 `WindowManager.LayoutParams.x` 贴合屏幕真实边缘半隐，消除右侧留白平切（`versionCode = 224`）。
+- **默认离线翻译 + 固定可滑翻译框 + 自动翻译**：默认启用「离线翻译」；输入与译文框分别固定高度（5–6 行 / 7 行）并支持框内顺滑上下滚动，长文本不再挤走翻译按钮；新增 `450ms` 输入/粘贴防抖自动翻译。
+- **修复多行中文翻译 Bug 与离线英译中精修**：改用逐字符检测 `containsChinese`/`containsEnglish`，彻底解决多行中文段落因 `.matches()` 不匹配换行符导致被当成英文输出的问题；离线英译中省略 `a/an/the` 冠词、剥离 `(个)` / `...` 冗余括号并扩充常用动词与句式词汇。
+- **设置精简与 5 套主题配色重绘**：移除重复按钮、冗余「课文阅读与听读」入口与过时发音许可项，将 2027 元旦彩蛋合并至「界面配色与外观」；重绘 `ThemePalette` 五套高对比质感配色。
+- 对应安装包与源码归档见 [release-v0.15.4](release-v0.15.4)。
+
 ## 0.15.3 · X 长按选词无障碍增强、悬浮窗权限快捷方式与离线汉英扩充
 
 - **X（Twitter）长按免复制取词增强**：`accessibility_selection_config.xml` 启用 `flagIncludeNotImportantViews` 与 `typeWindowStateChanged`；`SelectionAccessibilityService` 新增三层父节点点击查找、`viewId`（`copy`）识别及非输入框节点的 `ACTION_COPY` 递归触发，剪贴板写入等待延长至 `180ms`（`versionCode = 223`）。
