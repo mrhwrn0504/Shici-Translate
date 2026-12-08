@@ -1,5 +1,12 @@
 # 版本记录
 
+## 0.15.3 · X 长按选词无障碍增强、悬浮窗权限快捷方式与离线汉英扩充
+
+- **X（Twitter）长按免复制取词增强**：`accessibility_selection_config.xml` 启用 `flagIncludeNotImportantViews` 与 `typeWindowStateChanged`；`SelectionAccessibilityService` 新增三层父节点点击查找、`viewId`（`copy`）识别及非输入框节点的 `ACTION_COPY` 递归触发，剪贴板写入等待延长至 `180ms`（`versionCode = 223`）。
+- **悬浮窗权限快捷方式**：`shortcuts.xml` 新增「悬浮窗权限」与「免复制取词」桌面图标长按快捷方式；`MainActivity` 设置页新增「📌 添加「悬浮窗权限」桌面快捷方式」（Android 8.0+ `requestPinShortcut`）。
+- **离线汉英高频词库扩充**：在 `MlKitTranslationBackend` 中大幅扩充常用动词、介词、时态副词与高频名词词条，改善无网中译英表现。
+- 对应安装包（`8.26 MB`）与精简源码归档见 [release-v0.15.3](release-v0.15.3)。
+
 ## 0.15.2 · 悬浮窗点击即翻译＋自动朗读
 
 - **一触即译＋自动朗读**：`ProcessTextActivity` 弹窗打开时直接调用 `UnifiedVoicePlayer` 播放选中/剪贴板英文的统一清晰神经女声，再点一下悬浮窗收起卡片同时停止播放（`versionCode = 222`）。

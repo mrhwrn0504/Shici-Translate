@@ -8,18 +8,19 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.15.2/shici-0.15.2-arm64.apk)
-[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.15.2/shici-0.15.2-source.zip)
-[![Version](https://img.shields.io/badge/Version-0.15.2-c9a259)](release-v0.15.2/shici-0.15.2-arm64.apk)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.15.3/shici-0.15.3-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.15.3/shici-0.15.3-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.15.3-c9a259)](release-v0.15.3/shici-0.15.3-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[📥 下载 0.15.2 安装包（8.26 MB）](release-v0.15.2/shici-0.15.2-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.15.3 安装包（8.26 MB）](release-v0.15.3/shici-0.15.3-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-> **0.15.2 · 悬浮窗点击即翻译＋自动朗读（8.26 MB 轻量精修）**：
-> - **一触即译＋自动朗读**：选中或复制英文后点击悬浮窗，弹出译文卡片的同时自动播放统一清晰神经女声朗读；再点一下收起卡片并自动停播（`versionCode = 222`）。
-> - **延续 0.15.1 全项修复**：`8.26 MB` 轻量化架构（移除实验性 Bergamot 大模型）、本地磁盘缓存 `tts_cache` 秒播语音、以及左滑切换边缘裁切/暗条修复。
+> **0.15.3 · X 长按选词无障碍增强 + 悬浮窗权限快捷方式 + 离线汉英扩充（8.26 MB）**：
+> - **X（Twitter）长按选词免复制增强**：在 `SelectionAccessibilityService` 与 `accessibility_selection_config` 中启用 `flagIncludeNotImportantViews`、支持匹配多级父容器与 `viewId/copy`、并遍历支持 `ACTION_COPY` 的非输入框推文节点（`versionCode = 223`）。
+> - **悬浮窗 / 无障碍权限快捷方式**：长按桌面拾词图标新增「悬浮窗权限」「免复制取词」直达入口；设置页支持一键固定「悬浮窗权限」到手机桌面（`requestPinShortcut`）。
+> - **离线汉英高频词库扩充**：扩充 130+ 高频中英词条与日常表达，联网仍自动走有道/Google 双引擎神经翻译。
 
 ---
 
