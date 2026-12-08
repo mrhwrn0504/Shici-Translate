@@ -1,0 +1,2 @@
+0c4147d9e9096ef112db7249ba69cb3ba5ecac42442106b9cdbc9ae077087798  shici-0.15.2-arm64.apk
+adaf3cd5c39e80d3d8bf98adf0b0f0b0acfcfb6417fef48944d849537294d5b9  shici-0.15.2-source.zip

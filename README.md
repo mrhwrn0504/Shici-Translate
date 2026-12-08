@@ -8,19 +8,18 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.15.1/shici-0.15.1-arm64.apk)
-[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.15.1/shici-0.15.1-source.zip)
-[![Version](https://img.shields.io/badge/Version-0.15.1-c9a259)](release-v0.15.1/shici-0.15.1-arm64.apk)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.15.2/shici-0.15.2-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.15.2/shici-0.15.2-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.15.2-c9a259)](release-v0.15.2/shici-0.15.2-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[📥 下载 0.15.1 安装包（8.26 MB）](release-v0.15.1/shici-0.15.1-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.15.2 安装包（8.26 MB）](release-v0.15.2/shici-0.15.2-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-> **0.15.1 · 回归 8.26 MB 极速轻量 + 秒播统一语音 + 悬浮窗剪贴板秒翻 + 滑动边缘修复**：
-> - **回归轻量零崩溃架构（`8.26 MB`）**：移除实验性 Bergamot 大模型，恢复零延迟内置词典离线翻译 + 双引擎并发在线神经翻译 + 离线 ML Kit 英文书页 OCR。
-> - **秒播统一神经女声（`UnifiedVoicePlayer`）**：恢复国内直连百度神经网络清晰女声，并新增本地磁盘缓存（`tts_cache`）与弹窗预加载，重复词 `0ms` 瞬时播放，彻底消除延迟与音色漂移。
-> - **悬浮窗点击即翻剪贴板 + 左滑边缘色块修复**：优化 `ProcessTextActivity` 焦点延迟读取与英文句子识别；修复 `PageSwipeFrame` 硬件层缓存与残留旧页导致的左边缘裁切/暗条异常。
+> **0.15.2 · 悬浮窗点击即翻译＋自动朗读（8.26 MB 轻量精修）**：
+> - **一触即译＋自动朗读**：选中或复制英文后点击悬浮窗，弹出译文卡片的同时自动播放统一清晰神经女声朗读；再点一下收起卡片并自动停播（`versionCode = 222`）。
+> - **延续 0.15.1 全项修复**：`8.26 MB` 轻量化架构（移除实验性 Bergamot 大模型）、本地磁盘缓存 `tts_cache` 秒播语音、以及左滑切换边缘裁切/暗条修复。
 
 ---
 
