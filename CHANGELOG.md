@@ -1,5 +1,12 @@
 # 版本记录
 
+## 0.15.0 · 离线双向神经翻译一体包（Mozilla 学生模型 × Rust + NDK 二次优化）
+
+- **原生离线双向神经网络翻译（`libbergamot_jni.so`）**：集成 Mozilla Firefox Translations 蒸馏学生模型（`en-zh` / `zh-en`），基于 NDK 29 + `bergamot-translator` + Google `ruy` ARM64 NEON 推理引擎编译（16KB 页对齐 + `--gc-sections` 裁剪），替代纯词典逐词拼接（`versionCode = 220`）。
+- **Rust 流式 XZ/LZMA2 二次压缩（`libshici_core.so`）**：在 `rust_core` 集成纯 Rust `lzma-rs`，将双向模型压缩至 `68.37 MB` 内置 `assets/nmt/`；首次翻译时异步流式解包至本地私有目录，不阻塞 UI 线程，异常/非 arm64 环境自动回退本地词典。
+- **一包搞定（`76.95 MB`）**：单包同时包含双向离线神经翻译、离线 ML Kit 英文书页 OCR、4.5 万词 IPA 音标词典、全端统一百度清晰神经女声及 2027 元旦鎏金飘雪主题。
+- 对应安装包（`76.95 MB`）与源码归档见 [release-v0.15.0](release-v0.15.0)。
+
 ## 0.14.93 · 全端统一清晰神经女声朗读
 
 - **统一朗读音色（`UnifiedVoicePlayer`）**：主页查词、翻译页「朗读原文 / 朗读译文」、选段卡片与悬浮弹窗统一改用中国大陆直连的百度神经网络清晰女声（`fanyi.baidu.com/gettts`），断网自动回退本地 TTS（`versionCode = 217`）。
