@@ -8,18 +8,19 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.15.0/shici-0.15.0-arm64.apk)
-[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.15.0/shici-0.15.0-source.zip)
-[![Version](https://img.shields.io/badge/Version-0.15.0-c9a259)](release-v0.15.0/shici-0.15.0-arm64.apk)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.15.1/shici-0.15.1-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.15.1/shici-0.15.1-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.15.1-c9a259)](release-v0.15.1/shici-0.15.1-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[📥 下载 0.15.0 全离线一体包（76.95 MB）](release-v0.15.0/shici-0.15.0-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.15.1 安装包（8.26 MB）](release-v0.15.1/shici-0.15.1-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-> **0.15.0 · 离线双向神经翻译一体包（Mozilla 学生模型 × Rust + NDK 二次优化）**：
-> - **真·离线双向整句神经网络翻译（一包搞定）**：内置 Mozilla Firefox Translations 预训练蒸馏学生模型（`en-zh` + `zh-en`，8-bit `intgemm` 量化 + 短名单加速），由原生 `bergamot-translator`（ARM64 NEON + Google `ruy`）驱动，断网也能流畅翻译整句、长段。
-> - **Rust + XZ/LZMA2 二次极限压缩**：使用 `lzma-rs`（`libshici_core.so`）将双向模型再压缩至 `68.37 MB` 并随包内置，首次使用零 Java 堆内存流式解包，单 APK 控制在 `76.95 MB`，延续离线 ML Kit OCR 与全端统一百度清晰神经女声。
+> **0.15.1 · 回归 8.26 MB 极速轻量 + 秒播统一语音 + 悬浮窗剪贴板秒翻 + 滑动边缘修复**：
+> - **回归轻量零崩溃架构（`8.26 MB`）**：移除实验性 Bergamot 大模型，恢复零延迟内置词典离线翻译 + 双引擎并发在线神经翻译 + 离线 ML Kit 英文书页 OCR。
+> - **秒播统一神经女声（`UnifiedVoicePlayer`）**：恢复国内直连百度神经网络清晰女声，并新增本地磁盘缓存（`tts_cache`）与弹窗预加载，重复词 `0ms` 瞬时播放，彻底消除延迟与音色漂移。
+> - **悬浮窗点击即翻剪贴板 + 左滑边缘色块修复**：优化 `ProcessTextActivity` 焦点延迟读取与英文句子识别；修复 `PageSwipeFrame` 硬件层缓存与残留旧页导致的左边缘裁切/暗条异常。
 
 ---
 

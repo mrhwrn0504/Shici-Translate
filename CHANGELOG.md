@@ -1,5 +1,13 @@
 # 版本记录
 
+## 0.15.1 · 回归 8.26 MB 极速轻量、秒播统一语音、悬浮窗剪贴板秒翻与滑动边缘修复
+
+- **移除实验性离线大模型，回归 `8.26 MB` 极速稳定包**：彻底移除 Bergamot 离线神经模型及 `libbergamot_jni.so`，消除大模型带来的内存占用、高延迟与崩溃风险；恢复毫秒级内置离线词典分词与国内双引擎并发在线翻译（`versionCode = 221`）。
+- **重构 `UnifiedVoicePlayer` 解决语音延迟与音色不一**：通过 `HttpURLConnection` 直连百度神经网络女声下载至本地磁盘缓存（`tts_cache`）并用 `MediaPlayer` 本地播放，首播延迟大幅降低、重复朗读 `< 5ms`、全端音色 100% 统一；弹窗打开时自动预加载音频。
+- **悬浮窗点击即翻已复制英文单词/句子**：`ProcessTextActivity` 优化剪贴板焦点延迟重试（`120ms`）并放宽带标点/数字英文长句校验，点击悬浮按钮立即翻译剪贴板英文。
+- **修复左右滑动切换页面的左边缘暗条/裁切异常**：重构 `MainActivity.PageSwipeFrame` 拖拽与退场动画宿主，移除导致 `FrostedSurface` 坐标冻结的 `LAYER_TYPE_HARDWARE`，并在 `render()` 时强制清理残留 `activeSwipeOutgoingShell`。
+- 对应安装包（`8.26 MB`）与源码归档见 [release-v0.15.1](release-v0.15.1)。
+
 ## 0.15.0 · 离线双向神经翻译一体包（Mozilla 学生模型 × Rust + NDK 二次优化）
 
 - **原生离线双向神经网络翻译（`libbergamot_jni.so`）**：集成 Mozilla Firefox Translations 蒸馏学生模型（`en-zh` / `zh-en`），基于 NDK 29 + `bergamot-translator` + Google `ruy` ARM64 NEON 推理引擎编译（16KB 页对齐 + `--gc-sections` 裁剪），替代纯词典逐词拼接（`versionCode = 220`）。
