@@ -1,5 +1,12 @@
 # 版本记录
 
+## 0.15.5 · 全端上下滑动丝滑提速与离线翻译异步零卡顿
+
+- **全端上下滑动帧率大幅优化**：重构 `FrostedSurface`（移除软件 `clipPath` 与逐卡片重复全屏 `drawBitmap`，改用 GPU 硬件加速 `drawRoundRect` + 缓存 `BitmapShader`），同时将 `WinterSnowView` 设为独立硬件合成层并控制为 30fps 柔和飘雪，彻底消除词库/翻译/设置上下滑动掉帧（`versionCode = 225`）。
+- **离线点击翻译零卡顿 & 修复自动收起输入法**：为 `LocalVocabulary` 建立 O(1) 汉英倒排索引（替代 4.5 万词逐条正则扫描），将 `MlKitTranslationBackend` 迁回后台线程异步执行；同时移除 `translationChanged()` 完成时的冗余 `render()` 整页重建，彻底解决输入过程中自动退出输入法的问题。
+- **选中自动翻译（防抖延迟）+ 卡片内可取消**：无障碍划词（`700ms` 防抖）与翻译页选段（`650ms` 防抖）在手指停稳后自动弹出译文卡片并朗读；卡片底部新增「取消」与「暂停/开启划词弹窗」按钮，随时可关。
+- 对应安装包与源码归档见 [release-v0.15.5](release-v0.15.5)。
+
 ## 0.15.4 · 默认离线翻译、固定可滑翻译框、词库滑动修复与配色重绘
 
 - **修复词库页左右滑动失效与悬浮窗贴边裁切**：`PageSwipeFrame` 放宽边缘响应与水平判定并移除词库页非编辑区 `TextView` 拦截，修复左滑到词库后无法左右滑的问题；`FloatingTranslateService` 改为通过 `WindowManager.LayoutParams.x` 贴合屏幕真实边缘半隐，消除右侧留白平切（`versionCode = 224`）。
