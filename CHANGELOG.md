@@ -1,5 +1,11 @@
 # 版本记录
 
+## 0.14.93 · 全端统一清晰神经女声朗读
+
+- **统一朗读音色（`UnifiedVoicePlayer`）**：主页查词、翻译页「朗读原文 / 朗读译文」、选段卡片与悬浮弹窗统一改用中国大陆直连的百度神经网络清晰女声（`fanyi.baidu.com/gettts`），断网自动回退本地 TTS（`versionCode = 217`）。
+- **保持 8.11 MB 轻量化**：延续移除 PaddleOCR/ONNX 运行库后的精简包体；清理 `MainActivity.speak()` 旧版混合音源残留代码。
+- 对应安装包（`8.11 MB`）与精简源码归档（`4.95 MB`）见 [release-v0.14.93](release-v0.14.93)。
+
 ## 0.14.92 · 课文原序排列与翻译页去冗余
 
 - **按课文出现顺序排列（含搜索）**：`LearningWordSelector` 与 `MainActivity` 词汇/搜索列表默认保持课文从上到下的原始出现顺序（`versionCode = 216`）。

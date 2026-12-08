@@ -8,19 +8,18 @@
 拍照识词 · 课文词库 · 多语种翻译 · 本地学习资料
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.92/shici-0.14.92-arm64.apk)
-[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.14.92/shici-0.14.92-source.zip)
-[![Version](https://img.shields.io/badge/Version-0.14.92-c9a259)](release-v0.14.92/shici-0.14.92-arm64.apk)
+[![Architecture](https://img.shields.io/badge/ABI-arm64--v8a-4d6555)](release-v0.14.93/shici-0.14.93-arm64.apk)
+[![OCR](https://img.shields.io/badge/OCR-ML%20Kit%20Offline-5b7a68)](release-v0.14.93/shici-0.14.93-source.zip)
+[![Version](https://img.shields.io/badge/Version-0.14.93-c9a259)](release-v0.14.93/shici-0.14.93-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[📥 下载 0.14.92 安装包（仅 8.11 MB）](release-v0.14.92/shici-0.14.92-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载 0.14.93 安装包（仅 8.11 MB）](release-v0.14.93/shici-0.14.93-arm64.apk) · [📦 Releases](https://github.com/mrhwrn0504/shici/releases/latest) · [🚀 快速开始](QUICKSTART.md) · [✨ 功能详解](FEATURES.md) · [❓ 常见问题](FAQ.md) · [🛠️ 构建指南](BUILDING.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
-> **0.14.92 · 课文原序排列 + 翻译页精简版**：
-> - **词汇与搜索严格按课文出现顺序排列**：扫描出的重点词与关键词搜索结果均与书页阅读顺序保持一致，对照课文查词更顺手。
-> - **翻译页进一步去冗余**：去掉「更多」里的重复「朗读原文」按钮，并将模式切换更名为更自然的 **「在线翻译 / 离线翻译」**。
-> - 延续 `0.14.91` 的 8.11 MB 轻量包、毫秒级离线 ML Kit 书页 OCR、国内双引擎竞速翻译与底部磨砂选段卡片。
+> **0.14.93 · 统一清晰女声 + 8.11 MB 轻量化精修版**：
+> - **全端统一清晰神经女声（国内直连）**：新增 `UnifiedVoicePlayer`，无论是扫词卡发音、翻译页「朗读原文 / 朗读译文」、选段卡片还是悬浮快捷弹窗，全部统一为百度神经网络清晰女声（断网自动回退本地 TTS），彻底告别音线混杂与逐字母拼读。
+> - **8.11 MB 极致轻量包**：延续 `0.14.92` 移除重型 PaddleOCR 与 ONNX 运行库后的精简体积，内置离线 ML Kit 英文书页 OCR 与 4.5 万词 IPA 音标词典。
 
 ---
 
@@ -132,3 +131,5 @@ OCR、重点词筛选和翻译都可能出错；支持校对不代表能百分�
 0.14.91：修复 R8 裁剪 ML Kit 组件导致的拍照扫图闪退；将「选段译文」重绘为与词卡同款的底部磨砂滑出卡片；把「朗读原文」外置到翻译输入卡片底部工具栏。对应安装包与源码归档见 [release-v0.14.91](release-v0.14.91)。
 
 0.14.92：扫描词汇列表与搜索结果默认严格按课文出现顺序排列；移除「更多」菜单中重复的「朗读原文」按钮；将模式切换更名为「在线翻译 / 离线翻译」。对应安装包与源码归档见 [release-v0.14.92](release-v0.14.92)。
+
+0.14.93：全端接入 `UnifiedVoicePlayer`，统一采用中国大陆直连的百度神经网络清晰女声朗读中英文单词与句段（断网回退本地 TTS），告别多音源混杂；安装包保持 `8.11 MB` 轻量体积。对应安装包与源码归档见 [release-v0.14.93](release-v0.14.93)。
