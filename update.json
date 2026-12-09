@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 235,
-  "versionName": "0.16.5",
+  "versionCode": 236,
+  "versionName": "0.16.6",
   "minSdk": 26,
-  "sha256": "150e1d70d42e4bd530ed7e186ae2218bd99192f32860f0c0eb617301e3dd87dd",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.5/shici-0.16.5-arm64.apk",
-  "notes": "1. 新增应用内后台下载（含通知栏实时进度），不打断使用；\n2. 新增 HTTP Range 断点续传，弱网中断后可接续下载；\n3. 下载完自动校验 SHA-256 并直接跳转系统安装界面。"
+  "sha256": "a79510608abb480e4d6e019e1c404bf06df91f2e5bf88f2b87a7deee5341d814",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.6/shici-0.16.6-arm64.apk",
+  "notes": "1. 去掉启动自动弹出的复习弹窗；\n2. 悬浮窗支持后台常驻保活，并可在翻译页与悬浮弹窗内直接关闭；\n3. 修复长按划词翻译偶发失效问题，新增防无障碍被杀电池优化快捷入口与断开提醒；\n4. 优化设置页界面配色与外观排版间距。"
 }
