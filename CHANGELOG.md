@@ -1,5 +1,11 @@
 # 版本记录
 
+## 0.16.7 · 独立 `:float` 后台常驻进程（划掉后台不掉无障碍/悬浮窗）＋ 修复更新连接与下载速度
+
+- **悬浮窗与无障碍迁入独立 `:float` 常驻进程**：为 `FloatingTranslateService`、`SelectionAccessibilityService`、`ProcessTextActivity` 与 `TranslateTileService` 配置 `android:process=":float"` 及 `android:stopWithTask="false"`，在最近任务划掉主应用（删除后台）后，悬浮球与无障碍取词服务依然存活不断开（`versionCode = 237`）。
+- **接入全球官方 CDN（jsDelivr / Fastly）并优化下载速度**：在直连 GitHub 超时或缓慢时，自动切换 `cdn.jsdelivr.net` / `fastly.jsdelivr.net` 拉取 `update.json` 与安装包，并将缓冲区扩大至 `64 KB`，兼顾国内无 VPN 连接与开 VPN 高速下载。
+- 对应安装包与源码归档见 [release-v0.16.7](release-v0.16.7)。
+
 ## 0.16.6 · 去复习弹窗、悬浮窗后台常驻双端可关、选词修复与无障碍防被杀
 
 - **去掉启动复习弹窗**：移除进入应用时的「继续上次复习」弹窗与词表操作面板中的复习入口（`versionCode = 236`）。

@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 236,
-  "versionName": "0.16.6",
+  "versionCode": 237,
+  "versionName": "0.16.7",
   "minSdk": 26,
-  "sha256": "a79510608abb480e4d6e019e1c404bf06df91f2e5bf88f2b87a7deee5341d814",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.6/shici-0.16.6-arm64.apk",
-  "notes": "1. 去掉启动自动弹出的复习弹窗；\n2. 悬浮窗支持后台常驻保活，并可在翻译页与悬浮弹窗内直接关闭；\n3. 修复长按划词翻译偶发失效问题，新增防无障碍被杀电池优化快捷入口与断开提醒；\n4. 优化设置页界面配色与外观排版间距。"
+  "sha256": "5b445f8b71b82ca7cafd45010b71acb47912fc28263401af1a45777e70a6f3ed",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.7/shici-0.16.7-arm64.apk",
+  "notes": "1. 悬浮窗与无障碍迁入独立 :float 后台常驻进程（stopWithTask=false），划掉主应用后台不再掉线；\n2. 接入全球官方 CDN（jsDelivr / Fastly）并扩大下载缓冲，解决无 VPN 无法连接及开 VPN 下载缓慢；\n3. 无障碍断开改为仅顶栏轻量胶囊提醒，不再弹出打扰对话框。"
 }
