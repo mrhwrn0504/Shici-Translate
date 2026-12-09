@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 231,
-  "versionName": "0.16.1",
+  "versionCode": 232,
+  "versionName": "0.16.2",
   "minSdk": 26,
-  "sha256": "2f1b8724577bc0cda97c96d2c9b0f25696eb3fe2dc9fdbe10e281cfd921fea63",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.1/shici-0.16.1-arm64.apk",
-  "notes": "1. 元旦应用图标与贴边半透明悬浮球；\n2. 修复应用内误弹旧卡片与切换选词卡顿；\n3. 划词开关移至顶部，默认展开外观与元旦视觉；\n4. 打开单词自动朗读（可设开关）、弹窗全面美化；\n5. 阅读与听读接入元旦鎏金配色与丝滑滑动；\n6. 翻译框流畅滚动、选词自动翻译与方向自动调换。"
+  "sha256": "ddebe042e1b35cd1772f988c552920be87078b3afbdcda36545d73dee0a736e4",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.2/shici-0.16.2-arm64.apk",
+  "notes": "1. 全新「翻译」2027 元旦鎏金矢量图标；\n2. 悬浮球闲置半透明嵌边、点击恢复方圆形状；\n3. 剪贴板翻译提示条收窄美化。"
 }
