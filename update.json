@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 234,
-  "versionName": "0.16.4",
+  "versionCode": 235,
+  "versionName": "0.16.5",
   "minSdk": 26,
-  "sha256": "e053344eebeb4dabb75db02054284f5e880aaaf0c19a4a99d7de47dd681e5da0",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.4/shici-0.16.4-arm64.apk",
-  "notes": "1. 全端 15 处毛坯列表弹窗全面升级为 24dp 圆角磨砂底栏卡片；\n2. 选择配色新增实时色板圆点与说明；\n3. 扁平 2D 哑光元旦图标与课文记录界面优化。"
+  "sha256": "150e1d70d42e4bd530ed7e186ae2218bd99192f32860f0c0eb617301e3dd87dd",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.5/shici-0.16.5-arm64.apk",
+  "notes": "1. 新增应用内后台下载（含通知栏实时进度），不打断使用；\n2. 新增 HTTP Range 断点续传，弱网中断后可接续下载；\n3. 下载完自动校验 SHA-256 并直接跳转系统安装界面。"
 }
