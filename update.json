@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 238,
-  "versionName": "0.16.8",
+  "versionCode": 239,
+  "versionName": "0.16.9",
   "minSdk": 26,
-  "sha256": "5555856a67963dd5f1c0eaf39cdca4441e04aa797fd39908da2a29db994755f5",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.8/shici-0.16.8-arm64.apk",
-  "notes": "1. 新增「超级用户（Root）保持无障碍常驻」开关（su 授权后自动保留现有无障碍服务并守护本应用划词服务不断开）；\n2. 自动加入 Doze 电池白名单与后台运行白名单；\n3. 含 :float 独立进程保活与 jsDelivr CDN 高速更新。"
+  "sha256": "310c2af217c4bd05f2d3de012df8521192bf15b9de3282191088e69900026a03",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.9/shici-0.16.9-arm64.apk",
+  "notes": "1. 新增拖动悬浮球到底部「× 拖到此处关闭」热区，支持滑动删除悬浮球；\n2. 修复划掉后台后悬浮窗开关假开启状态，无需连点两次即可重开；\n3. 升级 4 线程 HTTP Range 并发下载，显著提升无 VPN 下载速度；\n4. 彻底修复开启 Root 守护后卡顿问题（正常运行时零次唤醒 su）。"
 }
