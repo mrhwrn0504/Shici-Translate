@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 237,
-  "versionName": "0.16.7",
+  "versionCode": 238,
+  "versionName": "0.16.8",
   "minSdk": 26,
-  "sha256": "5b445f8b71b82ca7cafd45010b71acb47912fc28263401af1a45777e70a6f3ed",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.7/shici-0.16.7-arm64.apk",
-  "notes": "1. 悬浮窗与无障碍迁入独立 :float 后台常驻进程（stopWithTask=false），划掉主应用后台不再掉线；\n2. 接入全球官方 CDN（jsDelivr / Fastly）并扩大下载缓冲，解决无 VPN 无法连接及开 VPN 下载缓慢；\n3. 无障碍断开改为仅顶栏轻量胶囊提醒，不再弹出打扰对话框。"
+  "sha256": "5555856a67963dd5f1c0eaf39cdca4441e04aa797fd39908da2a29db994755f5",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.8/shici-0.16.8-arm64.apk",
+  "notes": "1. 新增「超级用户（Root）保持无障碍常驻」开关（su 授权后自动保留现有无障碍服务并守护本应用划词服务不断开）；\n2. 自动加入 Doze 电池白名单与后台运行白名单；\n3. 含 :float 独立进程保活与 jsDelivr CDN 高速更新。"
 }

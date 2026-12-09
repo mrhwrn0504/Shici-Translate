@@ -1,5 +1,10 @@
 # 版本记录
 
+## 0.16.8 · 新增超级用户（Root）保持无障碍常驻守护
+
+- **新增 Root 无障碍常驻守护（`RootKeepAlive`）**：在「设置 → 快捷查词与悬浮窗」新增「🛡️ 超级用户（Root）保持无障碍常驻」开关；授权 `su`（Magisk / KernelSU / APatch）后，自动保留现有无障碍服务并确保持续启用本应用划词服务，同时将应用加入 Doze 电池白名单与后台运行白名单（`versionCode = 238`）。
+- 对应安装包与源码归档见 [release-v0.16.8](release-v0.16.8)。
+
 ## 0.16.7 · 独立 `:float` 后台常驻进程（划掉后台不掉无障碍/悬浮窗）＋ 修复更新连接与下载速度
 
 - **悬浮窗与无障碍迁入独立 `:float` 常驻进程**：为 `FloatingTranslateService`、`SelectionAccessibilityService`、`ProcessTextActivity` 与 `TranslateTileService` 配置 `android:process=":float"` 及 `android:stopWithTask="false"`，在最近任务划掉主应用（删除后台）后，悬浮球与无障碍取词服务依然存活不断开（`versionCode = 237`）。
