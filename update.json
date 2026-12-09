@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 232,
-  "versionName": "0.16.2",
+  "versionCode": 233,
+  "versionName": "0.16.3",
   "minSdk": 26,
-  "sha256": "ddebe042e1b35cd1772f988c552920be87078b3afbdcda36545d73dee0a736e4",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.2/shici-0.16.2-arm64.apk",
-  "notes": "1. 全新「翻译」2027 元旦鎏金矢量图标；\n2. 悬浮球闲置半透明嵌边、点击恢复方圆形状；\n3. 剪贴板翻译提示条收窄美化。"
+  "sha256": "80ae16ef4c90800ab8d8006f7d0de48efeab9ac34f0be53968e0119583b8af97",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.16.3/shici-0.16.3-arm64.apk",
+  "notes": "1. 扁平 2D 哑光元旦图标（朱砂红「元旦」印章＋雪花礼花星芒）；\n2. 修复课文记录灰杠与按钮配色，收窄排序栏；\n3. 去掉顶部突兀剪贴板横幅，精修阅读与听读顶栏。"
 }
