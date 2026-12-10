@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 241,
-  "versionName": "0.17.1",
+  "versionCode": 242,
+  "versionName": "0.17.2",
   "minSdk": 26,
-  "sha256": "2ed1146cb6fbab200a54c642bd0e151b17daa3f997013344cea6862ba335a377",
-  "downloadUrl": "https://api.gitcode.com/api/v5/repos/m0_72524113/shici/raw/release-v0.17.1%2Fshici-0.17.1-arm64.apk?ref=main",
-  "notes": "1. 重写更新检查与后台下载弹窗：24dp 圆角磨砂底部卡片、鎏金进度条、百分比徽标与胶囊按钮；\n2. 优先接入国内 GitCode (AtomGit) 托管源，免 VPN 高速检查更新与下载（保留 GitHub / jsDelivr 多路自动兜底）。"
+  "sha256": "6a9b80e776d056f683902656940cb2be0338000df8ce03c8cbfbec3fad54150d",
+  "downloadUrl": "https://api.gitcode.com/api/v5/repos/m0_72524113/shici/raw/release-v0.17.2%2Fshici-0.17.2-arm64.apk?ref=main",
+  "notes": "1. 升级 GitCode 官方 API v5 直链下载通道，国内免 VPN 直连检查更新与高速下载；\n2. 包含 24dp 圆角磨砂底栏更新与下载进度弹窗。"
 }

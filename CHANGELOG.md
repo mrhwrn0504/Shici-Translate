@@ -1,5 +1,10 @@
 # 版本记录
 
+## 0.17.2 · GitCode API v5 直链加速验证版
+
+- **升级 GitCode 官方 API v5 直链下载通道**：将 `AppUpdater` 与 `update.json` 的更新检查及安装包拉取切换为实测可用的 `api.gitcode.com/api/v5/repos/.../raw/...?ref=main` 端点，支持国内免 VPN 直连与 HTTP Range 断点续传（`versionCode = 242`）。
+- 对应安装包与源码归档见 [release-v0.17.2](release-v0.17.2)。
+
 ## 0.17.1 · 接入 GitCode 国内满速更新源 ＋ 全新磨砂底栏下载进度界面
 
 - **接入 GitCode（AtomGit）国内直连更新源**：`AppUpdater` 优先通过 `raw.gitcode.com` / `gitcode.com` 拉取 `update.json` 与安装包，国内免 VPN 即可跑满宽带，并保留 GitHub / jsDelivr 作为备用通道（`versionCode = 241`）。
