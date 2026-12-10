@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 243,
-  "versionName": "0.17.3",
+  "versionCode": 244,
+  "versionName": "0.17.4",
   "minSdk": 26,
-  "sha256": "ea2a13e999425b87992d519f8d1bd17034ec76583e56be90a8fc6e9959735a2a",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.3/shici-0.17.3-arm64.apk",
-  "notes": "1. 修复无法连接更新服务：接入 cdn.jsdelivr.net / fastly.jsdelivr.net / api.gitcode.com 与 GitHub 多路并发兜底；\n2. 统一全版本兼容更新地址，支持 24dp 圆角磨砂底栏下载与 SHA-256 校验安装。"
+  "sha256": "6f49605d5ee8070f7c44950dfae86b52a7ddf958231b071f397f92bf45c7e7c3",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.4/shici-0.17.4-arm64.apk",
+  "notes": "1. 优化更新源优选逻辑，自动跳过旧 CDN 缓存并取最新版本；\n2. 未开启安装权限时自动另存到系统「下载（Download）」目录的 shici-update.apk，并提示「去开启权限」或「打开下载目录」安装。"
 }

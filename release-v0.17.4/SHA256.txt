@@ -1,0 +1,2 @@
+6f49605d5ee8070f7c44950dfae86b52a7ddf958231b071f397f92bf45c7e7c3  shici-0.17.4-arm64.apk
+61a5cde64b83137de77e70a3855ec9864d5c94b3dbf9dfca8acd2efcb64f7d01  shici-0.17.4-source.zip

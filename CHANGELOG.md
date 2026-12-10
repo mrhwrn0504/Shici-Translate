@@ -1,5 +1,11 @@
 # 版本记录
 
+## 0.17.4 · 测试版：自动优选最高版本更新源 ＋ 安装权限友好引导
+
+- **优化更新源优选逻辑**：检查更新时优先读取实时源（GitCode API v5 / GitHub Raw），若某个 CDN 节点返回旧缓存版本会自动继续比对后续源并取最高 `versionCode`，避免被旧缓存误判为「已是最新版本」（`versionCode = 244`）。
+- **未开安装权限友好引导与下载目录另存**：若未开启「安装未知应用」权限，弹窗同时提示可点击「去开启权限」，并自动将安装包另存到系统 `Download/shici-update.apk`，支持一键「打开下载目录」在文件管理器或其他软件中直接安装。
+- 对应安装包与源码归档见 [release-v0.17.4](release-v0.17.4)。
+
 ## 0.17.3 · 修复更新服务连接与全版本兼容下载通道
 
 - **修复「无法连接更新服务」与「更新下载信息不完整」**：将 `update.json` 的 `downloadUrl` 统一为全版本兼容路径，并在 `AppUpdater` 中将 `cdn.jsdelivr.net` / `fastly.jsdelivr.net` / `api.gitcode.com` 与 GitHub 设为多路并发兜底，彻底避开 GitCode 匿名 API 偶发 `429` 限流（`versionCode = 243`）。
