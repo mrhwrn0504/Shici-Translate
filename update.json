@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 246,
-  "versionName": "0.17.6",
+  "versionCode": 247,
+  "versionName": "0.17.7",
   "minSdk": 26,
-  "sha256": "88ee32f7f75de36e622224dce05864c4d52517bbacc6a6f38c3c8536019293a6",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.6/shici-0.17.6-arm64.apk",
-  "notes": "1. 恢复 X / 浏览器划词自动翻译（免复制优先 + 选词工具栏自动触发兜底，带 2.5s 冷却）；\n2. 严禁中文长文误弹翻译卡片，非英文选区自动静默跳过；\n3. 修复开 VPN 时音频首播超时/失败（有道 + Google TTS 兜底）及 5 路并发更新检查。"
+  "sha256": "556d4dcb52e9e4e901ac4c1485b27da18cbdd53aab865c2fc6e4741303c55ab8",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.7/shici-0.17.7-arm64.apk",
+  "notes": "1. 悬浮窗独立优先走「有道 + Google 并发竞速」在线神经翻译（与主翻译页离线默认解耦），断网自动回退 Google ML Kit；\n2. 包含 X / 浏览器划词修复、中文长文防误弹、开 VPN 音频兜底及 5 路并发更新检查。"
 }
