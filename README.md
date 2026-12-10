@@ -9,12 +9,12 @@
 拍照识词 · 课文词库 · 跨软件悬浮取词朗读 · ML Kit 离线整句翻译
 
 [![Release](https://img.shields.io/github/v/release/mrhwrn0504/shici?style=flat-square&color=c9a259&label=Latest)](https://github.com/mrhwrn0504/shici/releases/latest)
-[![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-3DDC84?style=flat-square&logo=android&logoColor=white)](release-v0.17.8/shici-0.17.8-arm64.apk)
-[![ABI](https://img.shields.io/badge/ABI-arm64--v8a-4d6555?style=flat-square)](release-v0.17.8/shici-0.17.8-arm64.apk)
-[![Size](https://img.shields.io/badge/APK-14.91%20MB-5b7a68?style=flat-square)](release-v0.17.8/shici-0.17.8-arm64.apk)
+[![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-3DDC84?style=flat-square&logo=android&logoColor=white)](release-v0.17.9/shici-0.17.9-arm64.apk)
+[![ABI](https://img.shields.io/badge/ABI-arm64--v8a-4d6555?style=flat-square)](release-v0.17.9/shici-0.17.9-arm64.apk)
+[![Size](https://img.shields.io/badge/APK-14.91%20MB-5b7a68?style=flat-square)](release-v0.17.9/shici-0.17.9-arm64.apk)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-[📥 下载最新安装包 (v0.17.8 · 14.91 MB)](release-v0.17.8/shici-0.17.8-arm64.apk) · [🇨🇳 GitCode 国内镜像](https://gitcode.com/m0_72524113/shici) · [📦 历史版本](https://github.com/mrhwrn0504/shici/releases) · [📝 更新日志](CHANGELOG.md) · [🚀 快速开始](QUICKSTART.md) · [❓ 常见问题](FAQ.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
+[📥 下载最新安装包 (v0.17.9 · 14.91 MB)](release-v0.17.9/shici-0.17.9-arm64.apk) · [🇨🇳 GitCode 国内镜像](https://gitcode.com/m0_72524113/shici) · [📦 历史版本](https://github.com/mrhwrn0504/shici/releases) · [📝 更新日志](CHANGELOG.md) · [🚀 快速开始](QUICKSTART.md) · [❓ 常见问题](FAQ.md) · [💬 问题反馈](https://github.com/mrhwrn0504/shici/issues/new/choose)
 
 </div>
 
