@@ -1,5 +1,10 @@
 # 版本记录
 
+## 0.17.3 · 修复更新服务连接与全版本兼容下载通道
+
+- **修复「无法连接更新服务」与「更新下载信息不完整」**：将 `update.json` 的 `downloadUrl` 统一为全版本兼容路径，并在 `AppUpdater` 中将 `cdn.jsdelivr.net` / `fastly.jsdelivr.net` / `api.gitcode.com` 与 GitHub 设为多路并发兜底，彻底避开 GitCode 匿名 API 偶发 `429` 限流（`versionCode = 243`）。
+- 对应安装包与源码归档见 [release-v0.17.3](release-v0.17.3)。
+
 ## 0.17.2 · GitCode API v5 直链加速验证版
 
 - **升级 GitCode 官方 API v5 直链下载通道**：将 `AppUpdater` 与 `update.json` 的更新检查及安装包拉取切换为实测可用的 `api.gitcode.com/api/v5/repos/.../raw/...?ref=main` 端点，支持国内免 VPN 直连与 HTTP Range 断点续传（`versionCode = 242`）。

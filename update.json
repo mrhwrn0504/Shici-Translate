@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 242,
-  "versionName": "0.17.2",
+  "versionCode": 243,
+  "versionName": "0.17.3",
   "minSdk": 26,
-  "sha256": "6a9b80e776d056f683902656940cb2be0338000df8ce03c8cbfbec3fad54150d",
-  "downloadUrl": "https://api.gitcode.com/api/v5/repos/m0_72524113/shici/raw/release-v0.17.2%2Fshici-0.17.2-arm64.apk?ref=main",
-  "notes": "1. 升级 GitCode 官方 API v5 直链下载通道，国内免 VPN 直连检查更新与高速下载；\n2. 包含 24dp 圆角磨砂底栏更新与下载进度弹窗。"
+  "sha256": "ea2a13e999425b87992d519f8d1bd17034ec76583e56be90a8fc6e9959735a2a",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.3/shici-0.17.3-arm64.apk",
+  "notes": "1. 修复无法连接更新服务：接入 cdn.jsdelivr.net / fastly.jsdelivr.net / api.gitcode.com 与 GitHub 多路并发兜底；\n2. 统一全版本兼容更新地址，支持 24dp 圆角磨砂底栏下载与 SHA-256 校验安装。"
 }
