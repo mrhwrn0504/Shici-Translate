@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 244,
-  "versionName": "0.17.4",
+  "versionCode": 245,
+  "versionName": "0.17.5",
   "minSdk": 26,
-  "sha256": "6f49605d5ee8070f7c44950dfae86b52a7ddf958231b071f397f92bf45c7e7c3",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.4/shici-0.17.4-arm64.apk",
-  "notes": "1. 优化更新源优选逻辑，自动跳过旧 CDN 缓存并取最新版本；\n2. 未开启安装权限时自动另存到系统「下载（Download）」目录的 shici-update.apk，并提示「去开启权限」或「打开下载目录」安装。"
+  "sha256": "9646a6106bfe414cfe79dda071609c659cda0ec2cf83a7319f73e5776005c6c3",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.5/shici-0.17.5-arm64.apk",
+  "notes": "1. 每 24 小时启动自动静默检查新版本，发现新版自动弹出 24dp 圆角磨砂卡片引导下载；\n2. 未开启安装权限时自动另存到系统「下载（Download）」目录的 shici-update.apk，支持一键去开启权限或打开下载目录安装。"
 }
