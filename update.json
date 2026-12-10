@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 247,
-  "versionName": "0.17.7",
+  "versionCode": 248,
+  "versionName": "0.17.8",
   "minSdk": 26,
-  "sha256": "556d4dcb52e9e4e901ac4c1485b27da18cbdd53aab865c2fc6e4741303c55ab8",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.7/shici-0.17.7-arm64.apk",
-  "notes": "1. 悬浮窗独立优先走「有道 + Google 并发竞速」在线神经翻译（与主翻译页离线默认解耦），断网自动回退 Google ML Kit；\n2. 包含 X / 浏览器划词修复、中文长文防误弹、开 VPN 音频兜底及 5 路并发更新检查。"
+  "sha256": "2bffb03eb4b1d2beb26aedf541f56c7212f5241010972dcac1e53977ef09b7fb",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.8/shici-0.17.8-arm64.apk",
+  "notes": "1. 修复音频高延迟：恢复 1100ms/1500ms 极速超时并改为「百度 + 有道」双路并发竞速朗读（总等待封顶 1.6s），开 VPN 与不开 VPN 均秒播；\n2. 包含悬浮窗独立在线神经翻译、X/浏览器划词修复及中文长文防误弹。"
 }
