@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 240,
-  "versionName": "0.17.0",
+  "versionCode": 241,
+  "versionName": "0.17.1",
   "minSdk": 26,
-  "sha256": "a51e0eb51fee620ca4eb7d4fc1dd572deb22f09118fffd2f3b4297d35344b19e",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.0/shici-0.17.0-arm64.apk",
-  "notes": "1. 彻底移除后台自动复制，实现真正免复制取词并修复多行中文误判；\n2. 全端 57 处毛坯弹窗全部升级为 22dp 圆角磨砂卡片；\n3. 收紧翻译输入框并从更多中移除离线模型按钮；\n4. 含 4 线程 HTTP Range 并发高速下载。"
+  "sha256": "e2c820ede4ce85dd257172a0f583358ca886ef653bbc92f4c7a50dd14f28c97b",
+  "downloadUrl": "https://raw.gitcode.com/m0_72524113/shici/raw/main/release-v0.17.1/shici-0.17.1-arm64.apk",
+  "notes": "1. 重写更新检查与后台下载弹窗：24dp 圆角磨砂底部卡片、鎏金进度条、百分比徽标与胶囊按钮；\n2. 优先接入国内 GitCode (AtomGit) 托管源，免 VPN 高速检查更新与下载（保留 GitHub / jsDelivr 多路自动兜底）。"
 }
