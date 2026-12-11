@@ -1,9 +1,9 @@
 {
   "packageName": "io.github.zkwi.vocabularycapture.plus",
-  "versionCode": 249,
-  "versionName": "0.17.9",
+  "versionCode": 250,
+  "versionName": "0.17.10",
   "minSdk": 26,
-  "sha256": "1a3110b200f485db98aad1ef8149463ed79a309431ae0ebd01f6014c33b9c9a1",
-  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.9/shici-0.17.9-arm64.apk",
-  "notes": "1. 根治悬浮窗「第一次联网、第二次全走本地」Bug：0ms 先显本地释义/音标，同时始终并行拉取在线神经翻译刷新；\n2. 含极速双路并发音频（百度 + 有道）、X/浏览器划词修复及中文长文防误弹。"
+  "sha256": "ef0fa64615bd9a6452e121cfa3d1cc468ab691769cf5f65b1275f665f8cb2b6e",
+  "downloadUrl": "https://github.com/mrhwrn0504/shici/raw/main/release-v0.17.10/shici-0.17.10-arm64.apk",
+  "notes": "1. 悬浮窗译文卡片右上角新增来源实时徽标（在线神经 / 本地词典 / 离线兜底）；\n2. 在线翻译升级为有道 + Google clients5 + gtx 三路并发竞速，提高连续查词稳定性。"
 }
